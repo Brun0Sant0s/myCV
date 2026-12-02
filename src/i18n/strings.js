@@ -35,6 +35,7 @@ const en = {
             "Mobile and backend: React Native with Expo, Node.js, Firebase, REST APIs, Java and SQL",
             "Design and tools: Figma, UI/UX, Git and Agile/Scrum",
             "Product: requirements, stakeholders, UX and end-to-end delivery",
+            "AI-assisted development: prompt engineering and spec-driven development, with code review and testing",
         ],
         facts: [
             { label: "Education", items: [{ v: "BSc Computer Engineering", n: "IPB · expected 2027" }] },
@@ -146,6 +147,7 @@ const pt = {
             "Mobile e backend: React Native com Expo, Node.js, Firebase, REST APIs, Java e SQL",
             "Design e ferramentas: Figma, UI/UX, Git e Agile/Scrum",
             "Produto: requisitos, stakeholders, UX e entrega de ponta a ponta",
+            "Desenvolvimento assistido por IA: prompt engineering e spec-driven development, com revisão de código e testes",
         ],
         facts: [
             { label: "Formação", items: [{ v: "Licenciatura em Engenharia Informática", n: "IPB · conclusão em 2027" }] },
