@@ -18,8 +18,8 @@
 <br>
 
 <h2><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/01-overview-dark.svg">
-  <img src="./docs/readme/headers/01-overview-light.svg" width="100%" alt="01 Overview">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/overview-dark.svg">
+  <img src="./docs/readme/headers/overview-light.svg" width="100%" alt="01 Overview">
 </picture></h2>
 
 myCV is a one-page portfolio where every section is a file in an editor. The tab bar at the bottom has one `.jsx` file per section, the language is a JSX prop, the stack becomes a wall of code behind my name, and the contact form is a component you fill in and run.
@@ -29,8 +29,8 @@ It lives at **[brun0sant0s.github.io/myCV](https://brun0sant0s.github.io/myCV/)*
 <br>
 
 <h2><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/02-screens-dark.svg">
-  <img src="./docs/readme/headers/02-screens-light.svg" width="100%" alt="02 Screens">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/screens-dark.svg">
+  <img src="./docs/readme/headers/screens-light.svg" width="100%" alt="02 Screens">
 </picture></h2>
 
 <a href="https://brun0sant0s.github.io/myCV/"><img src="./docs/readme/desktop.webp" width="100%" alt="The site on desktop: the hero with the name over a wall of code, the About section, the swimlane experience timeline and a project with its screens"></a>
@@ -40,8 +40,8 @@ It lives at **[brun0sant0s.github.io/myCV](https://brun0sant0s.github.io/myCV/)*
 <br>
 
 <h2><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/03-features-dark.svg">
-  <img src="./docs/readme/headers/03-features-light.svg" width="100%" alt="03 Features">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/features-dark.svg">
+  <img src="./docs/readme/headers/features-light.svg" width="100%" alt="03 Features">
 </picture></h2>
 
 **Sections**
@@ -65,8 +65,8 @@ It lives at **[brun0sant0s.github.io/myCV](https://brun0sant0s.github.io/myCV/)*
 <br>
 
 <h2><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/04-tech-stack-dark.svg">
-  <img src="./docs/readme/headers/04-tech-stack-light.svg" width="100%" alt="04 Tech stack">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/tech-stack-dark.svg">
+  <img src="./docs/readme/headers/tech-stack-light.svg" width="100%" alt="04 Tech stack">
 </picture></h2>
 
 - **UI:** React 19, Tailwind CSS 3, Framer Motion 12 and React Icons
@@ -79,8 +79,8 @@ It lives at **[brun0sant0s.github.io/myCV](https://brun0sant0s.github.io/myCV/)*
 <br>
 
 <h2><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/05-develop-dark.svg">
-  <img src="./docs/readme/headers/05-develop-light.svg" width="100%" alt="05 Develop">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/develop-dark.svg">
+  <img src="./docs/readme/headers/develop-light.svg" width="100%" alt="05 Develop">
 </picture></h2>
 
 You need Node.js 18 or newer. The tests use the Chrome installed on your machine.
